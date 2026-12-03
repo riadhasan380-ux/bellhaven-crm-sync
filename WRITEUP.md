@@ -166,6 +166,6 @@ I used AI the way the brief encourages, and I stayed responsible for the decisio
 
 ## Time spent
 
-About 3.5 hours end to end: I registered at 7:42 PM and submitted at about 11:15 PM. That covers
+About 3.5 hours end to end: I registered at 7:42 PM and submitted at about 11 PM. That covers
 the build, laptop setup, review, the demo recording and submission, working with AI assistance
 throughout.
