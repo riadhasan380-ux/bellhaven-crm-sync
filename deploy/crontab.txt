@@ -1,0 +1,9 @@
+# Bellhaven -> CRM ownership sync: daily schedule (install with `crontab -e`).
+#
+# 06:15 every day, server local time. The job is READ-ONLY: it scrapes the website, reads the
+# CRM and queues proposals in data/state.db. Nothing is written to the CRM until a reviewer
+# approves a proposal in the review app (streamlit run app.py), which uses the same state.db.
+#
+# flock -n prevents two runs from overlapping; stdout/stderr go to a log file. The token is read
+# from the project's .env file (chmod 600), never from this crontab.
+15 6 * * * cd /opt/bellhaven-crm-sync && /usr/bin/flock -n /tmp/bellhaven-sync.lock ./.venv/bin/python -m bellhaven_sync run >> data/logs/cron.log 2>&1
