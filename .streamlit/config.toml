@@ -1,0 +1,11 @@
+[server]
+# Only this computer can reach the review app (it can write to the CRM).
+address = "localhost"
+headless = true
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[theme]
+base = "light"
