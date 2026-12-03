@@ -68,8 +68,8 @@ Double-click these in File Explorer, in this order:
 ## Schedule
 
 `deploy/crontab.txt` runs the job at 06:15 daily, wrapped in `flock` so two runs can't overlap.
-The job only queues proposals; reviewers work the queue in the app. I chose cron rather than
-GitHub Actions because the job and the review app share one SQLite decision store. Running on
+The job only queues proposals; reviewers work the queue in the app. Cron fits better than
+GitHub Actions here because the job and the review app share one SQLite decision store. Running on
 Actions would first need that store moved to a hosted database (see *What I'd build next* in
 WRITEUP.md).
 

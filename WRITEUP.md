@@ -85,7 +85,8 @@ Before any parent change, the pipeline checks lifetime revenue and outstanding A
   directly.
 - **Missing or invalid values:** manual review instead of a guess.
 - **Sandusky** has revenue and open AR, and Bellhaven no longer lists it. Millstone Health Partners
-  already has an account at the same address, so I linked the two rather than create a duplicate.
+  already has an account at the same address, so the pipeline proposed linking the two instead of
+  creating a duplicate, and I approved it.
 - **Crash safety.** Created ids are journaled immediately, and a create first checks whether the
   account already exists. A retry after a timeout therefore reuses the account instead of creating
   a second one, and the tests cover this.
@@ -134,19 +135,17 @@ Before any parent change, the pipeline checks lifetime revenue and outstanding A
 
 ## How I used AI tools
 
-- **Claude (Anthropic) was my coding agent.**
-  - **My constraints:** keep the API token out of code and logs, write nothing to the CRM without
-    my approval, follow the CHOW SOP exactly, make re-runs safe, and don't guess when the evidence
-    is thin.
-  - **What Claude did:** explored the website and API, proposed the matching design, wrote the
-    code, tests and documentation, set the project up on my Windows laptop, and applied the
-    decisions I approved through the review app.
-- **I directed the work and made the calls.**
-  - I reviewed the recommendations and the evidence behind the judgment calls (Kettering,
-    Ashtabula, Marietta and Tiffin, Sandusky, the near-miss names).
-  - I decided each proposal: 28 approved, 1 rejected.
-  - I recorded the demo.
-  - I reviewed the final reconciliation and re-run results.
+I used AI the way the brief encourages, and I stayed responsible for the decisions.
+
+- **Claude (Anthropic) was my coding agent.** I gave it the brief and my constraints: keep the API
+  token out of code and logs, write nothing to the CRM without my approval, follow the CHOW SOP
+  exactly, and make re-runs safe. It explored the website and API, proposed the matching design,
+  wrote the code, tests and documentation, set the project up on my Windows laptop, and applied the
+  decisions I approved through the review app.
+- **I checked the work and made the calls.** I reviewed the recommendations and the evidence behind
+  the judgment calls (Kettering, Ashtabula, Marietta and Tiffin, Sandusky, the near-miss names),
+  made each approve/reject decision (28 approved, 1 rejected), recorded the demo, and reviewed the
+  final reconciliation and re-run results.
 - **ChatGPT** helped me plan the workflow and phrase my instructions.
 
 ## Limitations
