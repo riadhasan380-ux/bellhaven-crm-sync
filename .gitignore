@@ -1,0 +1,24 @@
+# Secrets: the CRM token lives only in .env
+.env
+.env.*
+!.env.example
+
+# Local state: decisions database, logs, run snapshots
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
